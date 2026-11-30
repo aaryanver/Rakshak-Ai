@@ -1,0 +1,160 @@
+timestamp,source_ip,username,event_type,status,failed_logins,destination_port,bytes_transferred,country,user_agent,is_malicious,scenario
+2026-10-20T08:00:34+00:00,10.0.1.28,analyst_rahul,api_request,success,0,80,286429,IN,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:01:48+00:00,203.0.113.88,analyst_rahul,api_request,success,0,80,294754,US,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:03:01+00:00,10.0.2.45,dev_user1,web_login,success,0,443,222071,DE,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:03:40+00:00,10.0.2.45,dev_user1,web_login,success,0,80,188708,DE,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:04:33+00:00,192.168.1.104,analyst_rahul,web_login,success,0,53,41813,GB,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:05:39+00:00,198.51.100.14,hr_vikram,web_login,success,0,22,42333,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:06:47+00:00,10.0.2.45,marketing_sarah,api_request,success,0,443,140473,IN,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:07:28+00:00,10.0.1.28,hr_vikram,dns_lookup,success,0,3306,115641,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:08:17+00:00,10.0.3.12,analyst_rahul,file_read,success,0,3306,165481,US,curl/8.4.0,False,normal_baseline
+2026-10-20T08:09:27+00:00,10.0.2.45,finance_anita,api_request,success,0,3306,283079,DE,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:10:41+00:00,10.0.1.28,hr_vikram,api_request,success,0,80,25202,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:11:21+00:00,10.0.1.15,finance_anita,dns_lookup,success,0,53,277908,DE,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:11:42+00:00,192.168.1.110,finance_anita,db_query,success,0,22,58985,DE,curl/8.4.0,False,normal_baseline
+2026-10-20T08:12:22+00:00,45.145.66.11,ops_priya,file_read,success,0,443,266671,IN,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:13:46+00:00,195.154.122.9,hr_vikram,api_request,success,0,3306,799,GB,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:15:08+00:00,195.154.122.9,analyst_rahul,file_read,success,0,443,297958,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:16:30+00:00,192.168.1.104,analyst_rahul,api_request,success,0,53,288755,US,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:17:57+00:00,10.0.1.28,hr_vikram,db_query,success,0,443,163929,SG,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:19:13+00:00,10.0.1.28,hr_vikram,api_request,success,0,80,308943,GB,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:20:01+00:00,45.145.66.11,analyst_rahul,web_login,success,0,80,173739,IN,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:20:51+00:00,10.0.1.28,marketing_sarah,db_query,success,0,3306,302600,SG,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:22:11+00:00,198.51.100.14,ops_priya,dns_lookup,success,0,53,245355,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:22:38+00:00,10.0.1.15,ops_priya,api_request,success,0,3306,235702,US,curl/8.4.0,False,normal_baseline
+2026-10-20T08:23:21+00:00,10.0.1.15,marketing_sarah,dns_lookup,success,0,3306,51832,IN,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:23:42+00:00,10.0.1.28,analyst_rahul,api_request,success,0,53,112565,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:24:23+00:00,185.220.101.5,ops_priya,file_read,success,0,53,150052,SG,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:25:45+00:00,203.0.113.88,dev_user1,web_login,success,0,3306,32459,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:26:11+00:00,192.168.1.104,hr_vikram,api_request,success,0,3306,42501,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:26:39+00:00,10.0.3.12,finance_anita,web_login,success,0,3306,129587,GB,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:27:04+00:00,45.145.66.11,hr_vikram,db_query,success,0,22,137216,US,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:27:54+00:00,192.168.1.110,marketing_sarah,file_read,success,0,80,5383,SG,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:28:26+00:00,192.168.1.104,analyst_rahul,file_read,success,0,22,36566,US,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:29:22+00:00,192.168.1.104,dev_user1,file_read,success,0,3306,4601,GB,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:29:55+00:00,198.51.100.14,dev_user1,db_query,success,0,22,317605,US,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:30:41+00:00,10.0.2.45,finance_anita,db_query,success,0,80,48890,SG,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:31:06+00:00,10.0.1.28,analyst_rahul,file_read,success,0,53,289739,SG,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:31:27+00:00,45.145.66.11,analyst_rahul,api_request,success,0,22,305902,GB,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:32:42+00:00,195.154.122.9,dev_user1,web_login,success,0,443,131325,IN,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:33:54+00:00,10.0.1.28,hr_vikram,api_request,success,0,443,216661,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:34:56+00:00,192.168.1.110,ops_priya,api_request,success,0,80,201062,IN,curl/8.4.0,False,normal_baseline
+2026-10-20T08:35:44+00:00,10.0.3.12,dev_user1,file_read,success,0,443,117376,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:36:55+00:00,198.51.100.14,marketing_sarah,file_read,success,0,3306,210046,GB,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:37:18+00:00,10.0.2.45,analyst_rahul,api_request,success,0,22,20557,IN,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:38:33+00:00,10.0.2.45,marketing_sarah,dns_lookup,success,0,3306,61131,SG,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:39:17+00:00,185.220.101.5,marketing_sarah,web_login,success,0,3306,103803,DE,curl/8.4.0,False,normal_baseline
+2026-10-20T08:39:45+00:00,192.168.1.104,finance_anita,file_read,success,0,80,157955,GB,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:40:57+00:00,10.0.2.45,marketing_sarah,db_query,success,0,53,349114,SG,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:41:55+00:00,10.0.1.15,ops_priya,file_read,success,0,53,304579,GB,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:43:14+00:00,10.0.1.28,ops_priya,db_query,success,0,443,345927,IN,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:44:39+00:00,10.0.2.45,finance_anita,web_login,success,0,443,163249,US,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:45:17+00:00,185.220.101.5,analyst_rahul,db_query,success,0,80,239269,SG,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:46:01+00:00,10.0.3.12,finance_anita,dns_lookup,success,0,80,56382,SG,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:46:43+00:00,10.0.1.15,finance_anita,db_query,success,0,80,239817,US,curl/8.4.0,False,normal_baseline
+2026-10-20T08:48:10+00:00,10.0.3.12,hr_vikram,db_query,success,0,3306,224235,GB,curl/8.4.0,False,normal_baseline
+2026-10-20T08:48:50+00:00,10.0.3.12,finance_anita,file_read,success,0,22,273811,SG,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:49:45+00:00,195.154.122.9,ops_priya,api_request,success,0,22,283695,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:50:24+00:00,10.0.1.28,dev_user1,api_request,success,0,53,173977,GB,curl/8.4.0,False,normal_baseline
+2026-10-20T08:51:37+00:00,185.220.101.5,analyst_rahul,dns_lookup,success,0,3306,10740,GB,curl/8.4.0,False,normal_baseline
+2026-10-20T08:52:58+00:00,10.0.2.45,analyst_rahul,dns_lookup,success,0,53,282682,GB,Python-urllib/3.12,False,normal_baseline
+2026-10-20T08:53:46+00:00,185.220.101.5,ops_priya,dns_lookup,failure,1,22,212478,US,curl/8.4.0,False,normal_baseline
+2026-10-20T08:54:22+00:00,10.0.3.12,hr_vikram,db_query,success,0,80,44512,SG,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:55:41+00:00,185.220.101.5,dev_user1,file_read,success,0,22,177447,SG,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:56:54+00:00,10.0.3.12,marketing_sarah,web_login,success,0,80,183980,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:57:19+00:00,10.0.1.28,analyst_rahul,web_login,success,0,443,66676,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:58:06+00:00,10.0.2.45,ops_priya,api_request,success,0,80,86360,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T08:58:29+00:00,10.0.3.12,marketing_sarah,dns_lookup,success,0,443,40344,GB,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T08:59:02+00:00,192.168.1.110,finance_anita,db_query,success,0,3306,22032,DE,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:00:16+00:00,192.168.1.104,finance_anita,file_read,failure,1,53,257506,IN,curl/8.4.0,False,normal_baseline
+2026-10-20T09:01:22+00:00,10.0.3.12,finance_anita,api_request,success,0,3306,341527,DE,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:02:50+00:00,192.168.1.110,ops_priya,db_query,success,0,443,45936,DE,curl/8.4.0,False,normal_baseline
+2026-10-20T09:03:41+00:00,192.168.1.110,ops_priya,dns_lookup,success,0,53,170901,US,curl/8.4.0,False,normal_baseline
+2026-10-20T09:04:28+00:00,10.0.2.45,marketing_sarah,file_read,success,0,22,291894,IN,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:05:12+00:00,185.220.101.5,analyst_rahul,dns_lookup,success,0,443,250109,SG,curl/8.4.0,False,normal_baseline
+2026-10-20T09:05:34+00:00,185.220.101.5,analyst_rahul,api_request,success,0,3306,193972,SG,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:07:01+00:00,192.168.1.110,marketing_sarah,db_query,success,0,53,142538,DE,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:07:50+00:00,10.0.2.45,analyst_rahul,web_login,success,0,443,100922,US,curl/8.4.0,False,normal_baseline
+2026-10-20T09:08:45+00:00,192.168.1.104,finance_anita,db_query,success,0,80,102273,DE,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T09:09:51+00:00,192.168.1.110,dev_user1,db_query,success,0,80,29087,GB,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:10:27+00:00,10.0.3.12,finance_anita,web_login,success,0,3306,149575,SG,curl/8.4.0,False,normal_baseline
+2026-10-20T09:11:43+00:00,198.51.100.14,marketing_sarah,file_read,success,0,53,60314,IN,curl/8.4.0,False,normal_baseline
+2026-10-20T09:13:05+00:00,192.168.1.110,analyst_rahul,web_login,success,0,3306,159797,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T09:13:40+00:00,192.168.1.104,hr_vikram,db_query,success,0,443,274478,SG,curl/8.4.0,False,normal_baseline
+2026-10-20T09:14:56+00:00,10.0.3.12,marketing_sarah,file_read,success,0,80,320122,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T09:15:43+00:00,10.0.1.28,marketing_sarah,api_request,success,0,80,82568,IN,curl/8.4.0,False,normal_baseline
+2026-10-20T09:17:00+00:00,10.0.2.45,finance_anita,web_login,success,0,22,238543,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T09:17:53+00:00,10.0.1.28,finance_anita,dns_lookup,success,0,443,340047,US,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:18:31+00:00,195.154.122.9,analyst_rahul,db_query,success,0,3306,151815,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:19:50+00:00,10.0.3.12,finance_anita,file_read,success,0,53,230011,IN,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:20:15+00:00,192.168.1.104,ops_priya,file_read,failure,1,443,302069,GB,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:21:09+00:00,203.0.113.88,hr_vikram,dns_lookup,success,0,53,146334,US,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:22:24+00:00,10.0.1.15,finance_anita,dns_lookup,success,0,22,168826,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T09:23:26+00:00,10.0.2.45,ops_priya,dns_lookup,success,0,3306,19739,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:24:26+00:00,10.0.3.12,marketing_sarah,db_query,success,0,80,345303,GB,curl/8.4.0,False,normal_baseline
+2026-10-20T09:25:38+00:00,195.154.122.9,analyst_rahul,db_query,success,0,53,27559,US,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:27:08+00:00,10.0.3.12,dev_user1,dns_lookup,success,0,3306,125960,US,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:28:38+00:00,10.0.1.15,analyst_rahul,api_request,success,0,80,242431,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T09:30:01+00:00,45.145.66.11,finance_anita,file_read,success,0,53,248079,US,curl/8.4.0,False,normal_baseline
+2026-10-20T09:31:31+00:00,192.168.1.104,dev_user1,db_query,success,0,443,37100,DE,curl/8.4.0,False,normal_baseline
+2026-10-20T09:32:34+00:00,198.51.100.14,hr_vikram,file_read,success,0,3306,304546,SG,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T09:33:51+00:00,10.0.2.45,hr_vikram,db_query,success,0,53,239231,DE,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T09:34:41+00:00,10.0.3.12,hr_vikram,web_login,success,0,53,200374,SG,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T09:36:04+00:00,104.244.76.13,analyst_rahul,file_read,success,0,53,52777,GB,curl/8.4.0,False,normal_baseline
+2026-10-20T09:36:25+00:00,45.145.66.11,finance_anita,api_request,success,0,22,178003,GB,curl/8.4.0,False,normal_baseline
+2026-10-20T09:36:55+00:00,192.168.1.104,marketing_sarah,dns_lookup,success,0,53,284148,IN,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:37:23+00:00,10.0.2.45,dev_user1,api_request,success,0,53,52112,IN,curl/8.4.0,False,normal_baseline
+2026-10-20T09:38:04+00:00,198.51.100.14,finance_anita,web_login,success,0,80,154309,DE,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:39:19+00:00,185.220.101.5,dev_user1,db_query,success,0,443,89620,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:40:27+00:00,10.0.3.12,hr_vikram,db_query,success,0,53,334945,DE,curl/8.4.0,False,normal_baseline
+2026-10-20T09:41:19+00:00,185.220.101.5,finance_anita,file_read,success,0,443,39224,SG,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:42:17+00:00,192.168.1.110,finance_anita,file_read,success,0,22,104947,SG,curl/8.4.0,False,normal_baseline
+2026-10-20T09:42:50+00:00,10.0.2.45,dev_user1,db_query,success,0,22,12002,SG,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:43:11+00:00,192.168.1.110,hr_vikram,web_login,success,0,53,150548,US,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:44:16+00:00,192.168.1.104,dev_user1,file_read,success,0,443,329882,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:45:15+00:00,195.154.122.9,ops_priya,api_request,success,0,22,171794,SG,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_baseline
+2026-10-20T09:46:00+00:00,10.0.2.45,dev_user1,db_query,success,0,22,86768,DE,curl/8.4.0,False,normal_baseline
+2026-10-20T09:46:57+00:00,10.0.1.15,finance_anita,dns_lookup,success,0,443,118787,SG,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:48:03+00:00,10.0.1.15,analyst_rahul,file_read,success,0,53,193745,DE,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:49:11+00:00,10.0.1.15,finance_anita,api_request,success,0,3306,294839,DE,Python-urllib/3.12,False,normal_baseline
+2026-10-20T09:49:59+00:00,185.220.101.5,finance_anita,file_read,success,0,80,73783,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_baseline
+2026-10-20T09:50:57+00:00,203.0.113.88,ops_priya,db_query,success,0,53,195016,GB,curl/8.4.0,False,normal_baseline
+2026-10-20T09:55:57+00:00,185.220.101.5,analyst_rahul,ssh_login,failure,14,22,2048,RU,SSH-2.0-OpenSSH_8.9p1,True,repeated_failed_logins
+2026-10-20T09:56:32+00:00,195.154.122.9,dev_user1,login,failure,1,443,1200,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0,True,auth_burst_window
+2026-10-20T09:57:07+00:00,195.154.122.9,dev_user1,login,failure,1,443,1200,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0,True,auth_burst_window
+2026-10-20T09:57:42+00:00,195.154.122.9,dev_user1,login,failure,1,443,1200,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0,True,auth_burst_window
+2026-10-20T09:58:17+00:00,195.154.122.9,dev_user1,login,failure,1,443,1200,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0,True,auth_burst_window
+2026-10-20T09:58:52+00:00,195.154.122.9,dev_user1,login,failure,1,443,1200,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0,True,auth_burst_window
+2026-10-20T09:59:27+00:00,195.154.122.9,dev_user1,login,failure,1,443,1200,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0,True,auth_burst_window
+2026-10-20T10:09:27+00:00,45.145.66.11,admin,sudo_fail,failure,3,22,4096,IR,Paramiko-SSH,True,privileged_anomaly
+2026-10-20T10:11:27+00:00,104.244.76.13,root,privilege_escalation,failure,5,22,8192,anonymous_proxy,Linux console,True,root_anomalous_proxy
+2026-10-20T10:26:27+00:00,10.0.2.45,dev_user1,c2_socket_connect,success,0,4444,25600,US,curl/8.4.0,True,metasploit_port_4444
+2026-10-20T10:29:27+00:00,10.0.1.15,ops_priya,backdoor_traffic,success,0,1337,14200,DE,Python-urllib/3.12,True,backdoor_port_1337
+2026-10-20T10:49:27+00:00,10.0.3.12,marketing_sarah,data_export,success,0,443,84200000,US,AWS-SDK/1.2,True,large_transfer_anomaly
+2026-10-20T10:59:27+00:00,203.0.113.45,finance_anita,web_login,success,0,443,4200,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64),True,multi_ip_concurrent_1
+2026-10-20T11:03:27+00:00,198.51.100.22,finance_anita,web_login,success,0,443,3800,GB,Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X),True,multi_ip_concurrent_2
+2026-10-20T11:05:22+00:00,192.168.1.110,finance_anita,normal_browse,success,0,80,55379,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_post_baseline
+2026-10-20T11:07:48+00:00,192.168.1.104,ops_priya,normal_browse,success,0,443,37666,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_post_baseline
+2026-10-20T11:09:56+00:00,10.0.1.28,marketing_sarah,normal_browse,success,0,443,59287,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_post_baseline
+2026-10-20T11:12:25+00:00,10.0.1.15,marketing_sarah,normal_browse,success,0,443,72364,IN,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_post_baseline
+2026-10-20T11:13:12+00:00,10.0.2.45,ops_priya,normal_browse,success,0,80,17011,IN,curl/8.4.0,False,normal_post_baseline
+2026-10-20T11:14:03+00:00,10.0.1.28,finance_anita,normal_browse,success,0,80,7629,IN,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_post_baseline
+2026-10-20T11:15:14+00:00,192.168.1.104,dev_user1,normal_browse,success,0,80,9992,IN,Python-urllib/3.12,False,normal_post_baseline
+2026-10-20T11:16:20+00:00,10.0.1.28,hr_vikram,normal_browse,success,0,80,44064,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_post_baseline
+2026-10-20T11:18:40+00:00,10.0.1.15,hr_vikram,normal_browse,success,0,443,19964,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_post_baseline
+2026-10-20T11:20:29+00:00,10.0.1.28,marketing_sarah,normal_browse,success,0,80,4379,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_post_baseline
+2026-10-20T11:21:10+00:00,10.0.1.28,marketing_sarah,normal_browse,success,0,443,3068,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_post_baseline
+2026-10-20T11:22:23+00:00,10.0.1.28,analyst_rahul,normal_browse,success,0,443,69955,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_post_baseline
+2026-10-20T11:24:38+00:00,10.0.3.12,analyst_rahul,normal_browse,success,0,443,48453,IN,Python-urllib/3.12,False,normal_post_baseline
+2026-10-20T11:26:33+00:00,10.0.3.12,analyst_rahul,normal_browse,success,0,80,6683,IN,Python-urllib/3.12,False,normal_post_baseline
+2026-10-20T11:27:51+00:00,192.168.1.110,ops_priya,normal_browse,success,0,80,8972,IN,curl/8.4.0,False,normal_post_baseline
+2026-10-20T11:30:19+00:00,10.0.3.12,ops_priya,normal_browse,success,0,80,65260,IN,curl/8.4.0,False,normal_post_baseline
+2026-10-20T11:31:08+00:00,10.0.2.45,analyst_rahul,normal_browse,success,0,80,9609,IN,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15,False,normal_post_baseline
+2026-10-20T11:32:23+00:00,192.168.1.110,hr_vikram,normal_browse,success,0,443,50925,IN,Python-urllib/3.12,False,normal_post_baseline
+2026-10-20T11:34:10+00:00,10.0.3.12,marketing_sarah,normal_browse,success,0,443,13999,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_post_baseline
+2026-10-20T11:36:39+00:00,192.168.1.110,finance_anita,normal_browse,success,0,80,57370,IN,curl/8.4.0,False,normal_post_baseline
+2026-10-20T11:37:48+00:00,10.0.2.45,ops_priya,normal_browse,success,0,443,53262,IN,curl/8.4.0,False,normal_post_baseline
+2026-10-20T11:40:01+00:00,10.0.2.45,analyst_rahul,normal_browse,success,0,443,41963,IN,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_post_baseline
+2026-10-20T11:41:28+00:00,192.168.1.110,dev_user1,normal_browse,success,0,443,9799,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36,False,normal_post_baseline
+2026-10-20T11:43:54+00:00,10.0.1.15,analyst_rahul,normal_browse,success,0,443,13656,IN,Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36,False,normal_post_baseline
+2026-10-20T11:46:17+00:00,192.168.1.104,dev_user1,normal_browse,success,0,80,77869,IN,Python-urllib/3.12,False,normal_post_baseline
