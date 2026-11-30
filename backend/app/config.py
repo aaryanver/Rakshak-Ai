@@ -1,6 +1,7 @@
-import os
+import json
 from pathlib import Path
-from typing import List
+from typing import Any, List, Union
+from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 # Base directories
@@ -18,19 +19,46 @@ class Settings(BaseSettings):
     DEBUG: bool = True
 
     # Google Gemini API Settings
-    GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "")
-    GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-1.5-flash")
+    GEMINI_API_KEY: str = ""
+    GEMINI_MODEL: str = "gemini-1.5-flash"
 
-    # Database
-    DATABASE_URL: str = os.getenv("DATABASE_URL", f"sqlite:///{PROJECT_ROOT}/rakshak_ai.db")
+    # Database (SQLite locally; set DATABASE_URL to PostgreSQL in production)
+    DATABASE_URL: str = f"sqlite:///{PROJECT_ROOT}/rakshak_ai.db"
 
-    # CORS
-    CORS_ORIGINS: List[str] = [
+    # CORS (supports comma-separated string or JSON array in env vars)
+    CORS_ORIGINS: Union[str, List[str]] = [
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "http://localhost:3000",
         "http://127.0.0.1:3000"
     ]
+    CORS_ORIGIN_REGEX: str = r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$"
+
+    @field_validator("DATABASE_URL", mode="before")
+    @classmethod
+    def normalize_database_url(cls, v: Any) -> str:
+        if not v or not str(v).strip():
+            return f"sqlite:///{PROJECT_ROOT}/rakshak_ai.db"
+        url = str(v).strip()
+        # SQLAlchemy 2.0 requires postgresql:// instead of postgres://
+        if url.startswith("postgres://"):
+            url = "postgresql://" + url[len("postgres://"):]
+        return url
+
+    @field_validator("CORS_ORIGINS", mode="before")
+    @classmethod
+    def parse_cors_origins(cls, v: Any) -> List[str]:
+        if isinstance(v, list):
+            return [str(o).strip().rstrip("/") for o in v if str(o).strip()]
+        if isinstance(v, str):
+            raw = v.strip()
+            if not raw:
+                return []
+            if raw.startswith("["):
+                parsed = json.loads(raw)
+                return [str(o).strip().rstrip("/") for o in parsed if str(o).strip()]
+            return [o.strip().rstrip("/") for o in raw.split(",") if o.strip()]
+        return []
 
     # Detection Thresholds
     FAILED_LOGIN_THRESHOLD: int = 10

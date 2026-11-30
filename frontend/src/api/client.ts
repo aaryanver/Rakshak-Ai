@@ -11,16 +11,23 @@ import {
   SettingsData
 } from '../types';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL ?? '';
+const API_BASE = (import.meta.env.VITE_API_BASE_URL ?? '').trim().replace(/\/+$/, '');
 
 async function apiFetch(input: string, init?: RequestInit): Promise<Response> {
+  if (import.meta.env.PROD && !API_BASE) {
+    throw new Error(
+      'Backend API URL is not configured (VITE_API_BASE_URL is empty). Set VITE_API_BASE_URL in your Vercel environment variables.'
+    );
+  }
+
   try {
     return await fetch(`${API_BASE}${input}`, init);
   } catch (err: any) {
     const msg = err?.message || '';
     if (err instanceof TypeError || /failed to fetch|networkerror|load failed/i.test(msg)) {
+      const target = API_BASE || 'the configured API server';
       throw new Error(
-        'Cannot reach the Rakshak AI backend server (http://127.0.0.1:8000). Please ensure the FastAPI backend is running.'
+        `Cannot reach the Rakshak AI backend server (${target}). Please ensure the FastAPI backend is running and CORS is enabled.`
       );
     }
     throw err;
@@ -28,18 +35,29 @@ async function apiFetch(input: string, init?: RequestInit): Promise<Response> {
 }
 
 async function handleResponse<T>(res: Response): Promise<T> {
+  const contentType = res.headers.get('content-type') || '';
+
   if (!res.ok) {
     let errorMsg = `Server error (${res.status})`;
     try {
-      const errJson = await res.json();
-      if (errJson.detail) {
-        errorMsg = typeof errJson.detail === 'string' ? errJson.detail : JSON.stringify(errJson.detail);
+      if (contentType.includes('application/json')) {
+        const errJson = await res.json();
+        if (errJson.detail) {
+          errorMsg = typeof errJson.detail === 'string' ? errJson.detail : JSON.stringify(errJson.detail);
+        }
       }
     } catch {
       // ignore
     }
     throw new Error(errorMsg);
   }
+
+  if (contentType.includes('text/html')) {
+    throw new Error(
+      'Received an HTML page instead of API JSON. Verify VITE_API_BASE_URL points to your FastAPI backend.'
+    );
+  }
+
   return res.json();
 }
 

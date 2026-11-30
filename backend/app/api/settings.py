@@ -15,13 +15,20 @@ def get_system_settings():
     rag = RAGService.get_instance()
     docs = [d["title"] for d in rag.get_document_catalog()]
 
+    is_sqlite = "sqlite" in settings.DATABASE_URL.lower()
+    db_display = (
+        "sqlite:///rakshak_ai.db (local SQLite)"
+        if is_sqlite
+        else "postgresql://*** (managed persistent PostgreSQL)"
+    )
+
     return SettingsResponse(
         app_name=settings.APP_NAME,
         app_version=settings.APP_VERSION,
         environment=settings.ENVIRONMENT,
         gemini_configured=llm.is_configured,
         gemini_model=llm.model,
-        database_url="sqlite:///rakshak_ai.db (local persistent SQLite)",
+        database_url=db_display,
         knowledge_base_chunks=len(rag.chunks),
         knowledge_documents=docs,
         thresholds={

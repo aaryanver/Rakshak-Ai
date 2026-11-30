@@ -15,3 +15,16 @@ def test_root_endpoint(client):
     data = response.json()
     assert data["status"] == "online"
     assert "/docs" in data["docs_url"]
+
+def test_production_settings_parsing():
+    from app.config import Settings
+
+    s_csv = Settings(
+        CORS_ORIGINS="https://rakshak-ai.vercel.app/, http://localhost:5173",
+        DATABASE_URL="postgres://user:pass@db.example.com:5432/rakshak"
+    )
+    assert s_csv.CORS_ORIGINS == ["https://rakshak-ai.vercel.app", "http://localhost:5173"]
+    assert s_csv.DATABASE_URL == "postgresql://user:pass@db.example.com:5432/rakshak"
+
+    s_json = Settings(CORS_ORIGINS='["https://preview.vercel.app/"]')
+    assert s_json.CORS_ORIGINS == ["https://preview.vercel.app"]
